@@ -1,4 +1,4 @@
-# 👋 Salom, Men Bovaqulov
+# 👋 Salom, Men Bovaqulov Muhammadali
 
 <div align="center">
   
@@ -10,14 +10,14 @@
   ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
   
   ```
-  💻 Python Backend Dasturchi | REST API Me'mori | Baza Dizayneri
+  💻 Python Backend Dasturchi | REST API Me'mori | Baza Dizayneri | Micro servis arxetektori | AI integratsiyalash
   ```
   
 </div>
 
 ---
 
-🎯 **Men ishtiyoqli Python Backend Dasturchi** bo'lib, kuchli, masshtabga mos va samarali server tomonlama ilovalarni yaratishda mutaxassislik qilaman. Men toza kod yozishni, optimal ma'lumotlar bazasi sxemalari dizayni qilishni va ajoyib foydalanuvchi tajribasi bilan ta'minlaydigan API-larni yaratishni yoqtiram.
+🎯 **Men Python Backend Dasturchi** bo'lib, kuchli, masshtabga mos va samarali server tomonlama ilovalarni yaratishda mutaxassislik qilaman. Men toza kod yozishni, optimal ma'lumotlar bazasi sxemalari dizayni qilishni va ajoyib foydalanuvchi tajribasi bilan ta'minlaydigan API-larni yaratishni yoqtiram.
 
 ## 🚀 Ixtisoslashuvim
 - **Backend Rivojlantirish**: REST API-lar, Mikservislar, Server Arxitekturasi
@@ -115,14 +115,6 @@
   
 </div>
 
-## 📫 How to Reach Me
-```
-📧 Email: your-email@example.com
-🔗 GitHub: @bovaqulov
-💼 LinkedIn: Your LinkedIn Profile
-🐦 Twitter: @your_handle
-💻 Portfolio: your-portfolio.com
-```
 
 ## 🎯 My Goals
 ```
